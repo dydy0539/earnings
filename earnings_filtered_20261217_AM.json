@@ -1,0 +1,81 @@
+{
+  "date": "20261217",
+  "scraped_at": "2026-12-17T21:03:18.954175-05:00",
+  "filter_criteria": {
+    "revenue_growth_rules": [
+      ">10M revenue and >50% growth",
+      ">100M revenue and >30% growth",
+      ">500M revenue and >25% growth",
+      ">1000M revenue and >20% growth",
+      ">5000M revenue and >15% growth"
+    ],
+    "eps_beat_rules": [
+      ">10M revenue and >50% EPS beat",
+      ">100M revenue and >30% EPS beat",
+      ">500M revenue and >25% EPS beat",
+      ">1000M revenue and >20% EPS beat",
+      ">5000M revenue and >15% EPS beat"
+    ],
+    "tracking_list": [
+      "AAPL",
+      "AMZN",
+      "ASML",
+      "BAC",
+      "BLK",
+      "C",
+      "GOOGL",
+      "JPM",
+      "META",
+      "MS",
+      "MSFT",
+      "NFLX",
+      "NVDA",
+      "TSLA",
+      "WFC"
+    ],
+    "tracking_list_count": 15
+  },
+  "companies": [
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "revenue_millions": 63613,
+      "revenue_raw": "$63,613.00 Mil (reported)",
+      "growth_rate": 366.3,
+      "growth_raw": "366.3%",
+      "eps_estimate": 38.49,
+      "reported_eps": 39.93,
+      "eps_surprise_pct": 4.4741,
+      "source": "api/caldata",
+      "filter_reason": "revenue_growth_criteria"
+    },
+    {
+      "ticker": "BB",
+      "name": "BlackBerry Limited",
+      "revenue_millions": 163.7,
+      "revenue_raw": "$163.70 Mil (reported)",
+      "growth_rate": 15.4,
+      "growth_raw": "15.4%",
+      "eps_estimate": 0.05,
+      "reported_eps": 0.09,
+      "eps_surprise_pct": 125,
+      "source": "api/caldata",
+      "filter_reason": "eps_beat_criteria"
+    },
+    {
+      "ticker": "AVO",
+      "name": "Mission Produce, Inc.",
+      "revenue_millions": 455.1,
+      "revenue_raw": "$455.10 Mil (reported)",
+      "growth_rate": 42.7,
+      "growth_raw": "42.7%",
+      "eps_estimate": 0.33,
+      "reported_eps": 0.31,
+      "eps_surprise_pct": -6.06,
+      "source": "api/caldata",
+      "filter_reason": "revenue_growth_criteria"
+    }
+  ],
+  "total_filtered": 3,
+  "total_original": 10
+}
