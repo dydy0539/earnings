@@ -1,0 +1,23 @@
+{
+  "date": "20261218",
+  "scraped_at": "2026-12-18T20:58:01.031160-05:00",
+  "session": "amc",
+  "companies": [
+    {
+      "symbol": "IHT",
+      "company_name": "InnSuites Hospitality Trust",
+      "time": "After Market Close",
+      "source": "api/caldata",
+      "quarter": null,
+      "eps_estimate": null,
+      "revenue_estimate_millions": 2.09,
+      "prior_year_sales_millions": null,
+      "reported_eps": 0.01,
+      "reported_revenue_millions": 2.086,
+      "eps_surprise_pct": 999,
+      "revenue_millions": 2.09,
+      "revenue_raw": "$2.09 Mil (reported)"
+    }
+  ],
+  "status": "success"
+}
